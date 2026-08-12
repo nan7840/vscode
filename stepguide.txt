@@ -1,0 +1,8 @@
+git init
+git add filename
+git commit-m "first commit"
+git branch  -M main
+git config --global user.email :email id"
+git congfig --global user.name "nan7840"
+git  remote add origin https://github.com/nan7840/vscode.git
+git push -u origin main
